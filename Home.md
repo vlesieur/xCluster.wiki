@@ -24,11 +24,12 @@ classes lignes et colonnes, (iii) les paramètres spécifiques à l'algorithme c
 Le travail à réaliser dans le cadre de ce PPD peut s’inspirer de gCLUTO [2] qui offre une interface graphique
 pour la classification simple.
 ### Outils mis en oeuvre
-NodeJS [3], Python, MongoDB [4], zeroMQ http://www.zerorpc.io/   
+NodeJS [3], Python, MongoDB [4], zeroMQ [5]  
 ### Encadrant : Aghiles Salah (aghiles.salah@parisdescartes.fr).
 ### Références
 + [1] http://coclust.readthedocs.io/en/latest/index.html
 + [3] http://glaros.dtc.umn.edu/gkhome/cluto/gcluto/overview
 + [3] https://nodejs.org/en/
 + [4] https://www.mongodb.org/
++ [5] http://www.zerorpc.io/ 
 
