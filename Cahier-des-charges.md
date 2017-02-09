@@ -1,9 +1,9 @@
 ### Qu'est-ce que la classification ?
-C'est le regroupement de ligne de données en classes.
+C'est le regroupement de ligne de données en classes. Le regroupement s'effectue par similarité. On parle de cluster.
 ### Qu'est-ce que la classification croisée ?
 C'est le regroupement de lignes de données en classes couplé au regroupement de colonnes en classe.
 ### Comment fonctionne coClust ?
-CoClust permet de faire de la classification croisée en passant par des matrices carrées, c'est-à-dire des matrices avec le même nombre de lignes et de colonnes.
+CoClust permet de faire de la classification croisée en passant par des matrices carrées, c'est-à-dire des matrices avec le même nombre de lignes et de colonnes. Le résultat est alors une matrice à blocs diagones.
 ### Quels document faut-il rendre à la fin du PPD ? 
 Il faut rendre le projet et une présentation.
 ### Quelles fonctionnalités doivent être implémentées de gCluto ?
