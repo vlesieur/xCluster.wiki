@@ -24,7 +24,7 @@ classes lignes et colonnes, (iii) les paramètres spécifiques à l'algorithme c
 Le travail à réaliser dans le cadre de ce PPD peut s’inspirer de gCLUTO [2] qui offre une interface graphique
 pour la classification simple.
 ### Outils mis en oeuvre
-NodeJS [3], Python, MongoDB [4], zeroMQ [5], AzureAD [6]  
+NodeJS [3], Python, MongoDB [4], zeroMQ [5], AzureAD [6], Node file manager [7]  
 ### Encadrant : Aghiles Salah (aghiles.salah@parisdescartes.fr).
 ### Références
 + [1] http://coclust.readthedocs.io/en/latest/index.html
@@ -33,4 +33,5 @@ NodeJS [3], Python, MongoDB [4], zeroMQ [5], AzureAD [6]
 + [4] https://www.mongodb.org/
 + [5] http://www.zerorpc.io/ 
 + [6] https://docs.microsoft.com/fr-fr/azure/active-directory/develop/active-directory-devquickstarts-angular 
++ [7] https://github.com/efeiefei/node-file-manager
 
