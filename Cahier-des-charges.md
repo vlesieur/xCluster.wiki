@@ -9,7 +9,10 @@ Il y a trois fonctionnalités à implémenter :
 ### Exemple de jeu de données
 Les jeux de données à tester sont des matrices creuses.
 ### Formats à prendre en compte
-Les formats matlab (.mat) et csv doivent être pris en compte
+Les formats matlab (.mat) et csv doivent être pris en compte.
+A là fin, l'ensemble des formats présentés dans la doc doivent être pris en charge.
 ### La gestion des fichiers doit-elles être local ou en ligne ?
 Dans un premier temps, la gestion des fichiers doit être local.
 Dans un second temps, il faut faire une gestion des fichiers en ligne couplée à une gestion des utilisateurs.
+### Initialisation des jeux de données
+L'initialisation doit se faire à partir de vecteurs (Aghiles va fournir le code).
