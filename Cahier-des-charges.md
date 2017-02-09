@@ -8,6 +8,7 @@ Il y a trois fonctionnalités à implémenter :
 
 ### Exemple de jeu de données
 Les jeux de données à tester sont des matrices creuses.
+Aghiles doit nous donner un jeu de test.
 ### Formats à prendre en compte
 Les formats matlab (.mat) et csv doivent être pris en compte.
 A là fin, l'ensemble des formats présentés dans la doc doivent être pris en charge.
