@@ -27,8 +27,8 @@ pour la classification simple.
 NodeJS [3], Python, MongoDB [4].
 ### Encadrant : Aghiles Salah (aghiles.salah@parisdescartes.fr).
 ### Références
-[1] http://coclust.readthedocs.io/en/latest/index.html
-[3] http://glaros.dtc.umn.edu/gkhome/cluto/gcluto/overview
-[3] https://nodejs.org/en/
-[4] https://www.mongodb.org/
++ [1] http://coclust.readthedocs.io/en/latest/index.html
++ [3] http://glaros.dtc.umn.edu/gkhome/cluto/gcluto/overview
++ [3] https://nodejs.org/en/
++ [4] https://www.mongodb.org/
 
