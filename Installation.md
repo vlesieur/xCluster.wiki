@@ -1,7 +1,7 @@
 # Installation 
 ## Python 
 + Télécharger et installer la distribution Python Anaconda
-+ **Donner les droits en lecture et écriture à tous les utilisateurs au répertoire contenant Python**
++ **Donner les droits en lecture et écriture à tous les utilisateurs au répertoire de Python**
 
 ## CoClust
 + Télécharger et installer Visual C++ Build Tools disponible ici : http://landinghub.visualstudio.com/visual-cpp-build-tools
