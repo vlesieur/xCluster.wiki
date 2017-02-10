@@ -4,6 +4,8 @@
 + Donner les droits en lecture et écriture à tous les utilisateurs au répertoire contenant Python
 
 ## CoClust
++ Télécharger et installer Visual C++ Build Tools disponible ici : http://landinghub.visualstudio.com/visual-cpp-build-tools
++ Redémarrer l'ordinateur
 + Executer l'invité de commandes en mode administrateur et taper les lignes suivantes :
  + python -m pip install numpy
  + python -m pip install scipy
