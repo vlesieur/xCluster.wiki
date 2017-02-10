@@ -32,6 +32,6 @@ NodeJS [3], Python, MongoDB [4], zeroMQ [5], AzureAD [6], Node file manager (peu
 + [3] https://nodejs.org/en/
 + [4] https://www.mongodb.org/
 + [5] http://www.zerorpc.io/ 
-+ [6] https://docs.microsoft.com/fr-fr/azure/active-directory/develop/active-directory-devquickstarts-angular 
++ [6] https://docs.microsoft.com/fr-fr/azure/active-directory/develop/active-directory-devquickstarts-angular , https://azure.microsoft.com/en-us/resources/samples/active-directory-angularjs-singlepageapp/
 + [7] https://github.com/efeiefei/node-file-manager
 
