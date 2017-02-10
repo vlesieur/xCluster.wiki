@@ -5,12 +5,12 @@
 
 ## CoClust
 + Executer l'invité de commandes en mode administrateur et taper les lignes suivantes :
-++ python -m pip install numpy
-++ python -m pip install scipy
-++ python -m pip install atlas
-++ python -m pip install coclust
+ + python -m pip install numpy
+ + python -m pip install scipy
+ + python -m pip install atlas
+ + python -m pip install coclust
 
 ## ZeroMQ
 + Télécharger et installer ZeroMQ
-+ Executer l'invité de commandes en mode administrateur et taper les lignes suivantes :
-++ python -m pip install zerorpc
+ + Executer l'invité de commandes en mode administrateur et taper les lignes suivantes :
+ + python -m pip install zerorpc
