@@ -10,7 +10,7 @@
  + python -m pip install numpy
  + python -m pip install scipy
  + python -m pip install atlas
- + python -m pip install coclust
+ + python -m pip install coclust[alldeps]
 
 ## ZeroMQ
 + Télécharger et installer ZeroMQ
